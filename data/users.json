@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "nom": "sofien",
+        "prenom": "messi",
+        "fullname": "sofien messi",
+        "role": "admin",
+        "email": "sofienmessi123@gmail.com",
+        "direction": "direction informatique"
+    },
+    {
+        "id": 2,
+        "nom": "ahmed",
+        "prenom": "chawechi",
+        "fullname": "Ahmed chawechi",
+        "role": "equipe energie",
+        "email": "sofienmessi123@gmail.com",
+        "direction": "direction general"
+    },
+    {
+        "id": 3,
+        "nom": "hatim",
+        "prenom": "hatim",
+        "fullname": "hatim hatim",
+        "role": "user",
+        "email": "sofienmessi123@gmail.com",
+        "direction": "direction de production"
+    }
+]
+
+
+
